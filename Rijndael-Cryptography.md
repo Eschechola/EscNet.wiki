@@ -21,3 +21,11 @@ string encryptedPhrase = rijndael.Encrypt("phrase to be encrypted");
 <pre>
 string decryptedPhrase = rijndael.Decrypt("phrase to be decrypted");
 </pre>
+
+<br><br>
+
+<br>
+
+<p align="center">2020 &copy;</p>
+
+<br>
