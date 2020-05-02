@@ -22,6 +22,7 @@ public class ExampleController : ControllerBase
          _httpContextAcessor = httpContextAcessor;
     }
     
+
     [Route("/get-ip")]
     public IActionResult IP()
     {
