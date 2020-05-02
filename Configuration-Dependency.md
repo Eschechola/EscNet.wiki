@@ -18,6 +18,7 @@
 <pre>
 var configuration = SettingsInjection.Configuration;
 string text = configuration["Example Text"];
+</pre>
 
 <br><br>
 
@@ -26,4 +27,3 @@ string text = configuration["Example Text"];
 <p align="center">2020 &copy;</p>
 
 <br>
-</pre>
