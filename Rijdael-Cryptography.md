@@ -6,7 +6,7 @@ string encryptionKey = "encryption_key";
 var rijndael = new RijndaelCrypto(encryptionKey);
 </pre>
 
-<br>
+<br><br>
 
 <p>Now to encrypt the phrase use</p>
 
@@ -14,6 +14,7 @@ var rijndael = new RijndaelCrypto(encryptionKey);
 string encryptedPhrase = rijndael.Encrypt("phrase to be encrypted");
 </pre>
 
+<br><br>
 
 <p>And to decrypt the phrase use</p>
 
